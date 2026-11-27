@@ -1,0 +1,10 @@
+{
+  "name": "@fnext/ooxml",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OOXML interoperability boundary and conformance corpus metadata.",
+  "scripts": {
+    "check": "node --check scripts/verify-corpus.mjs",
+    "test": "node scripts/verify-corpus.mjs"
+  }
+}

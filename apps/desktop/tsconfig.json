@@ -1,0 +1,9 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "preserve",
+    "types": ["node", "electron-vite/node"],
+    "noEmit": true
+  },
+  "include": ["electron.vite.config.ts", "src"]
+}

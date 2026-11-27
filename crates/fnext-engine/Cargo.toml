@@ -1,0 +1,13 @@
+[package]
+name = "fnext-engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "The deterministic workbook and calculation core for Fnext Sheets."
+
+[lints]
+workspace = true
+
+[lib]
+name = "fnext_engine"
+path = "src/lib.rs"

@@ -1,0 +1,16 @@
+[package]
+name = "fnext-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "A small command-line interface for exercising the Fnext calculation engine."
+
+[lints]
+workspace = true
+
+[dependencies]
+calamine = "0.38.0"
+fnext-engine = { path = "../fnext-engine" }
+rust_xlsxwriter = "0.104.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
